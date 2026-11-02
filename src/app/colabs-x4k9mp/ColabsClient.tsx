@@ -120,7 +120,7 @@ const T = {
 
 // ── Data ─────────────────────────────────────────────────
 const STATS = [
-  { val: "111K", es: "Instagram",              en: "Instagram",            sub_es: "@pacomont24",                       sub_en: "@pacomont24" },
+  { val: "112,7K", es: "Instagram",              en: "Instagram",            sub_es: "@pacomont24",                       sub_en: "@pacomont24" },
   { val: "17,6K",  es: "TikTok",                 en: "TikTok",               sub_es: "@pacomont24",                       sub_en: "@pacomont24" },
   { val: "9,61%",  es: "Engagement posts",        en: "Post engagement",      sub_es: "últimos 12 meses",                  sub_en: "last 12 months" },
   { val: "8,45%",  es: "Engagement reels",        en: "Reel engagement",      sub_es: "últimos 12 meses",                  sub_en: "last 12 months" },
@@ -353,7 +353,7 @@ export default function ColabsClient() {
           </div>
           <p style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase" as const, letterSpacing: "0.1em", color: C.muted, margin: "0 0 12px" }}>{t.countries_l}</p>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 20 }}>
-            {([["🇪🇸 España","Spain","21,6%"],["🇲🇽 México","Mexico","20,4%"],["🇦🇷 Argentina","Argentina","7,6%"],["🇨🇴 Colombia","Colombia","5,6%"]] as [string,string,string][]).map(([es,en,pct]) => (
+            {([["🇪🇸 España","Spain","21,95%"],["🇲🇽 México","Mexico","19,99%"],["🇦🇷 Argentina","Argentina","7,69%"],["🇨🇴 Colombia","Colombia","5,6%"]] as [string,string,string][]).map(([es,en,pct]) => (
               <div key={es} style={{ display: "flex", justifyContent: "space-between", padding: "10px 14px", background: "#fff", borderRadius: 8, border: `1px solid ${C.border}` }}>
                 <span style={{ fontSize: 13 }}>{lang === "es" ? es : en}</span>
                 <span style={{ fontSize: 13, fontWeight: 700, color: C.gold }}>{pct}</span>
